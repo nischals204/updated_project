@@ -1,0 +1,11 @@
+2026-03-18 15:05:45.789924 - FRAUD: http://free-win-prize.com
+2026-03-18 15:05:51.819679 - FRAUD: http://free-win-prize.com
+2026-03-18 15:13:14.086796 - FRAUD: http://bonus-offer-click.net
+2026-03-18 15:13:17.102219 - FRAUD: http://bonus-offer-click.net
+2026-03-18 15:13:20.115596 - FRAUD: http://click-offer-now.net
+2026-03-18 15:13:29.147154 - FRAUD: http://bonus-offer-click.net
+2026-03-18 15:13:35.176381 - FRAUD: http://bonus-offer-click.net
+2026-03-18 15:13:35.541271 - FRAUD: http://click-offer-now.net
+2026-03-18 15:13:38.197186 - FRAUD: http://click-offer-now.net
+2026-03-18 15:13:38.563613 - FRAUD: http://free-win-prize.com
+2026-03-18 15:13:44.603255 - FRAUD: http://free-win-prize.com

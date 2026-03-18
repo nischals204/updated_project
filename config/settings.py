@@ -1,0 +1,1 @@
+DETECTION_INTERVAL = 3  # seconds
